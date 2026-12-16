@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import HeroSection from './components/HeroSection';
-import ChristmasCarolingBanner from './components/ChristmasCarolingBanner';
+import ChristmasCarolingRecap from './components/ChristmasCarolingRecap';
 import ChurchImage from '@/components/ChurchImage';
 import { fetchCsv } from '@/lib/fetchCsv';
 import { Button } from '@/components/ui/button';
@@ -49,8 +49,8 @@ export default function Home() {
   }, []);
   return (
     <div className="min-h-screen">
-      {/* Featured Event: Community Christmas Caroling (auto-hides after Dec 12, 2026) */}
-      <ChristmasCarolingBanner />
+      {/* Christmas Caroling recap video (auto-hides Jan 11, 2027) */}
+      <ChristmasCarolingRecap />
 
       {/* Hero Section */}
       <HeroSection />

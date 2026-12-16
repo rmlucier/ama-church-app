@@ -62,7 +62,7 @@ git status
 ```
 ama-church-app/
 ├── app/                    # Next.js App Router pages
-│   ├── components/         # Page-scoped components (HeroSection, ChristmasCarolingBanner)
+│   ├── components/         # Page-scoped components (HeroSection, ChristmasCarolingRecap)
 │   ├── about/              # Mission, values, leadership
 │   ├── churches/           # Church directory + map
 │   ├── contact/            # Mailto form
